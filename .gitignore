@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+
+# Logs
+logs/
+
+# Mac
+.DS_Store
+
+# Large raw files
+*.csv
+*.parquet
